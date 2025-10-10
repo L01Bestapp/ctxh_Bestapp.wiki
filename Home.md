@@ -1,4 +1,4 @@
-# 📖 Chào mừng đến với Wiki của dự án "UNI VOLUNTEER APP" - QUẢN LÝ CÔNG TÁC XÃ HỘI
+# 📖 Chào mừng đến với Wiki của dự án "UNI VOLUNTEER APP" - ỨNG DỤNG QUẢN LÝ CÔNG TÁC XÃ HỘI
 
 Chào mừng bạn đã đến với không gian làm việc của dự án UNI VOLUNTEER APP! Đây là nơi chúng tôi lưu trữ toàn bộ thông tin, tài liệu và kế hoạch liên quan đến việc xây dựng ứng dụng di động kết nối sinh viên với các hoạt động công tác xã hội.
 
