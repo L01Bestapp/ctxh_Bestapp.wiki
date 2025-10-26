@@ -14,3 +14,5 @@ Dưới đây là toàn bộ các tài liệu quan trọng của dự án. Hãy 
 3. [Business Canvas](./Business-Canvas) - Mô hình kinh doanh chi tiết, xác định các yếu tố cốt lõi từ khách hàng, giá trị mang lại cho đến dòng doanh thu.
 4. [MVP Features](./MVP-Features) - Danh sách các tính năng tối thiểu (MVP) cho phiên bản đầu tiên và lý do lựa chọn dựa trên ma trận Tác động - Nỗ lực (Impact-Effort Matrix).
 5. [User Flows](./User-Flows) - Sơ đồ luồng người dùng cho các tính năng quan trọng nhất, mô tả từng bước tương tác của người dùng với ứng dụng.
+6. [UI/UX Design (Figma)](./Figma) - Toàn bộ thiết kế giao diện chi tiết của ứng dụng.
+7. [Database Design (ERD)](./Db) - Sơ đồ cấu trúc cơ sở dữ liệu (Entity-Relationship Diagram).
